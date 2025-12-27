@@ -1,0 +1,12 @@
+platform :ios, '13.0'
+
+target 'ios-github-pages-app' do
+  use_frameworks!
+
+  # Add any dependencies you need here
+  # For example, if you want to use Alamofire, you would add:
+  # pod 'Alamofire'
+
+  # If you are using a WebView, you might want to include:
+  pod 'WebKit'
+end

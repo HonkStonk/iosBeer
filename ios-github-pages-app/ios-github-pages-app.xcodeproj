@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xcodeproj SYSTEM "file://localhost/System/Library/DTXcode/Plug-ins/Xcode3Core.ideplugin/Contents/Resources/Project.xcodeproj/Project.xcproject">
+<xcodeproj>
+    <objectVersion>46</objectVersion>
+    <rootObject>PBXProject</rootObject>
+    <objects>
+        <PBXProject>
+            <isa>PBXProject</isa>
+            <attributes>
+                <LastUpgradeCheck>1200</LastUpgradeCheck>
+                <ORGANIZATIONNAME>YourOrganizationName</ORGANIZATIONNAME>
+            </attributes>
+            <targets>
+                <PBXNativeTarget>
+                    <isa>PBXNativeTarget</isa>
+                    <name>ios-github-pages-app</name>
+                    <productName>ios-github-pages-app</productName>
+                    <productReference>ios-github-pages-app</productReference>
+                    <buildConfigurationList>BuildConfigurationList</buildConfigurationList>
+                    <buildPhases>
+                        <PBXBuildPhase>
+                            <isa>PBXBuildPhase</isa>
+                            <files>
+                                <PBXFileReference>
+                                    <isa>PBXFileReference</isa>
+                                    <name>AppDelegate.swift</name>
+                                    <path>ios-github-pages-app/AppDelegate.swift</path>
+                                </PBXFileReference>
+                                <PBXFileReference>
+                                    <isa>PBXFileReference</isa>
+                                    <name>SceneDelegate.swift</name>
+                                    <path>ios-github-pages-app/SceneDelegate.swift</path>
+                                </PBXFileReference>
+                                <PBXFileReference>
+                                    <isa>PBXFileReference</isa>
+                                    <name>ContentView.swift</name>
+                                    <path>ios-github-pages-app/ContentView.swift</path>
+                                </PBXFileReference>
+                                <PBXFileReference>
+                                    <isa>PBXFileReference</isa>
+                                    <name>WebView.swift</name>
+                                    <path>ios-github-pages-app/WebView.swift</path>
+                                </PBXFileReference>
+                                <PBXFileReference>
+                                    <isa>PBXFileReference</isa>
+                                    <name>Info.plist</name>
+                                    <path>ios-github-pages-app/Info.plist</path>
+                                </PBXFileReference>
+                            </files>
+                        </PBXBuildPhase>
+                    </buildPhases>
+                </PBXNativeTarget>
+            </targets>
+        </PBXProject>
+    </objects>
+</xcodeproj>
